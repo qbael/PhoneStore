@@ -1,0 +1,58 @@
+#h2 {
+    text-align: center;
+    margin: 10px auto;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.payment {
+    display: flex;
+    flex-wrap: wrap;
+    border: solid 3px #C4C4C4;
+    border-radius: 20px;
+    background-color: #F8F9FA;
+    width: 80%;
+    justify-content: center;
+    margin: 0 auto;
+    position: relative;
+}
+
+#complete-btn {
+    padding: 10px 10px;
+    text-align: center;
+    border-radius: 10px;
+    margin-top: 30px;
+    background-color: red;
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .payment {
+        width: 90%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #complete-btn {
+        width: 90%;
+        margin: 20px auto;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    #h2 {
+        font-size: 20px;
+        margin: 15px auto;
+    }
+
+    .payment {
+        width: 95%;
+        padding: 10px;
+    }
+
+    #complete-btn {
+        padding: 8px;
+        font-size: 12px;
+    }
+}

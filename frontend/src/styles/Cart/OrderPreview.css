@@ -1,0 +1,139 @@
+.order-preview-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.order-preview {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 800px;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.order-preview h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.preview-section {
+    margin-bottom: 20px;
+}
+
+.preview-section h5 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.preview-section p {
+    margin: 5px 0;
+}
+
+.preview-section table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.preview-section th, .preview-section td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: center;
+}
+
+.preview-actions {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#confirm-order-btn {
+    padding: 10px 20px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 10px;
+}
+
+#confirm-order-btn:hover {
+    background-color: #218838;
+}
+
+#cancel-order-btn {
+    padding: 10px 20px;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#cancel-order-btn:hover {
+    background-color: #c82333;
+}
+
+@media (max-width: 768px) {
+    .order-preview {
+        width: 90%;
+        max-height: 90vh;
+        padding: 15px;
+    }
+
+    .preview-section table {
+        font-size: 14px;
+    }
+
+    .preview-section th, .preview-section td {
+        padding: 6px;
+    }
+
+    .preview-actions button {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .order-preview {
+        width: 95%;
+        padding: 10px;
+    }
+
+    .order-preview h3 {
+        font-size: 18px;
+    }
+
+    .preview-section h5 {
+        font-size: 16px;
+    }
+
+    .preview-section p {
+        font-size: 14px;
+    }
+
+    .preview-section table {
+        font-size: 12px;
+    }
+
+    .preview-section th, .preview-section td {
+        padding: 4px;
+    }
+
+    .preview-actions button {
+        padding: 6px 10px;
+        font-size: 12px;
+        margin: 5px;
+    }
+}
